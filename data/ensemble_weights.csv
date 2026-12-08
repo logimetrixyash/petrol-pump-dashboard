@@ -1,0 +1,4 @@
+Model,Weight
+Prophet,0.3479
+RandomForest,0.3291
+Ridge,0.323

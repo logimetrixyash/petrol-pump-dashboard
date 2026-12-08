@@ -1,0 +1,119 @@
+ID,Date,Fuel Category,Expense Category,Employee,Salary Deduction?,Title,Description,Amount (₹),Created By
+1,2026-08-30,Other,Maintenance,HEERALAL,No,Plant,Plant expenses,600.0,Admin User
+6,2026-08-30,Other,Staff Welfare,SHAILESH YADAV,No,Shailesh Personal Petrol,Shailesh Personal Petrol,500.0,Admin User
+5,2026-08-30,Other,Maintenance,UPENDRA YADAV,No,tata shyam petrol,tata shyam petrol,500.0,Admin User
+2,2026-08-30,Other,Maintenance,HEERALAL,No,Lucknow sabji,,2000.0,Admin User
+3,2026-08-30,Other,Maintenance,— (Pump Expense),No,Ikbal deepo kharcha,,600.0,Admin User
+4,2026-08-30,Other,Maintenance,HEERALAL,No,Tractor Khuraki,Tractor Khuraki,700.0,Admin User
+8,2026-09-01,Other,Maintenance,UPENDRA YADAV,No,mahi chai expence,mahi chai expence,80.0,Admin User
+7,2026-09-01,Other,Generator,HEERALAL,No,D.G generator,D.G generator,3000.0,Admin User
+9,2026-09-02,Other,Generator,SHAILESH YADAV,No,D.G generator,D.G generator,3000.0,Admin User
+10,2026-09-03,Other,Maintenance,HEERALAL,No,Ikbal deepo kharcha,Ikbal deepo kharcha,500.0,Admin User
+11,2026-09-04,Other,Generator,SHAILESH YADAV,No,D.G generator,D.G generator,3000.0,Admin User
+12,2026-09-04,Other,Salary,INDRESH BIND,No,Indresh bind advance,Indresh bind advance,2000.0,Admin User
+13,2026-09-05,Other,Maintenance,SHAILESH YADAV,No,Tractor Khuraki,Tractor Khuraki,500.0,Admin User
+14,2026-09-07,Other,Generator,SHAILESH YADAV,No,D.G generator,D.G generator,3000.0,Admin User
+15,2026-09-09,Other,Generator,SHAILESH YADAV,No,D.G generator,D.G generator,3000.0,Admin User
+18,2026-09-10,Other,Maintenance,KAVITA,No,Ikbal deepo kharcha,Ikbal deepo kharcha,700.0,Admin User
+16,2026-09-10,Other,Salary,CHOTU KUMAR,No,Chotu Advance,Chotu Advance,1000.0,Admin User
+17,2026-09-10,Other,Maintenance,KAVITA,No,Tractor Khuraki,Tractor Khuraki,700.0,Admin User
+19,2026-09-12,Other,Generator,CHOTU KUMAR,No,D.G generator,D.G generator,3000.0,Admin User
+20,2026-09-13,Other,Maintenance,KAVITA,No,WIFI Recharge expense,WIFI Recharge expense,1060.0,Admin User
+21,2026-09-14,Other,Maintenance,CHOTU KUMAR,No,Electricity Cost,Electricity Cost,400.0,Admin User
+22,2026-09-15,Other,Generator,CHOTU KUMAR,No,D.G generator,D.G generator,3000.0,Admin User
+23,2026-09-16,Other,Generator,HEERALAL,No,DG Generator,DG Generator,3000.0,Manager
+24,2026-09-17,Other,Generator,SANJAY YADAV,No,DG Generator,DG Generator,3000.0,Manager
+25,2026-09-17,Other,Tanker Driver,KAVITA,No,Taikar khuraki,tankar khuraki,700.0,Manager
+26,2026-09-17,Other,Maintenance,KAVITA,No,Dipo kharch,Ekbal Ali,700.0,Manager
+28,2026-09-17,Petrol,Maintenance,RAMPRAVESH,No,Tata Ciaz pertol varansi,Tata Ciaz petrol varansi,4000.0,Manager
+27,2026-09-18,Other,Maintenance,RAMPRAVESH,No,viswakarma puja kharch,viswakarma puja kharch,490.0,Manager
+30,2026-09-19,Other,Salary,KAVITA,No,रसोइया सैलरी अगस्त माह,रसोइया सैलरी अगस्त माह,4000.0,Manager
+29,2026-09-19,Other,Generator,HEERALAL,No,DG Generator,DG Generator,3000.0,Manager
+31,2026-09-20,Other,Generator,CHOTU KUMAR,No,D.G Generator,D.G Generator,3000.0,Manager
+33,2026-09-21,Other,Salary,SANJAY YADAV,No,संजय यादव सैलरी अगस्त माह,संजय यादव सैलरी अगस्त माह,7600.0,Manager
+34,2026-09-21,Other,Maintenance,RAMPRAVESH,No,"LEKHPAL, NHAI sttaf nasta","LEKHPAL,NHAI sttaf nadta",1870.0,Manager
+35,2026-09-21,Other,Generator,SHAILESH YADAV,No,DG Generator,DG Generator,3000.0,Manager
+32,2026-09-21,Other,Salary,UPENDRA YADAV,No,उपेंद्र यादव सैलरी अगस्त माह,उपेंद्र यादव सैलरी अगस्त माह,6960.0,Manager
+36,2026-09-22,Other,Salary,UPENDRA YADAV,No,बेचू सैलरी अगस्त माह,बेचू सैलरी अगस्त माह,9040.0,Manager
+37,2026-09-22,Other,Maintenance,UPENDRA YADAV,No,सब्जी लखनऊ,सब्जी लखनऊ,1880.0,Manager
+38,2026-09-22,Other,Salary,SANJAY YADAV,No,इंद्रेश सैलरी अगस्त माह,इंद्रेश सैलरी अगस्त माह,7341.0,Manager
+39,2026-09-22,Other,Generator,CHOTU KUMAR,No,DG Generator,DG Generator,3000.0,Manager
+40,2026-09-23,Other,Maintenance,CHOTU KUMAR,No,टैंकर खुराकी,टैंकर खुराकी,700.0,Manager
+41,2026-09-23,Other,Maintenance,CHOTU KUMAR,No,डिपो खर्च इकबाल,डिपो खर्च इकबाल,600.0,Manager
+42,2026-09-23,Other,Maintenance,CHOTU KUMAR,No,NHAI chai Nasta,NHAI chai nasta,1000.0,Manager
+43,2026-09-24,Other,Salary,SANJAY YADAV,No,स्वीपर सैलरी अगस्त माह,स्वीपर सैलरी अगस्त माह,7000.0,Manager
+44,2026-09-24,Other,Generator,CHOTU KUMAR,No,DG Generator,DG Generator,3000.0,Manager
+45,2026-09-24,Other,Maintenance,KAVITA,No,NHAI chai Nasta,NHAI chai nasta,1360.0,Manager
+46,2026-09-25,Other,Salary,HEERALAL,No,बबलू सैलरी अगस्त माह,बबलू सैलरी अगस्त माह,9600.0,Manager
+47,2026-09-25,Other,Salary,HEERALAL,No,Vinod Kumar CNG salary August month,विनोद कुमार सीएनजी सैलरी अगस्त माह,9600.0,Manager
+48,2026-09-26,Other,Generator,SANJAY YADAV,No,DG Generator,DG Generator,3000.0,Manager
+49,2026-09-26,Other,Salary,UPENDRA YADAV,No,Mali salary August month,Mali salary August month,1800.0,Manager
+50,2026-09-27,Other,Generator,UPENDRA YADAV,No,DG Generator,DG Generator,3132.0,Manager
+51,2026-09-28,Other,Maintenance,CHOTU KUMAR,No,NHAI nasta kharch BTL,NHAI nasta kharch BTL,1160.0,Manager
+52,2026-09-29,Other,Maintenance,KAVITA,No,DG Sarvice payment,DG Sarvice payment,15380.0,Manager
+53,2026-09-30,Other,Salary,CHOTU KUMAR,No,मनोज गुप्ता अगस्त माह सैलरी,मनोज गुप्ता अगस्त माह सैलरी,9600.0,Manager
+54,2026-09-30,Other,Maintenance,CHOTU KUMAR,No,DG Generator,DG Generator,3000.0,Manager
+55,2026-10-01,Other,Maintenance,SANJAY YADAV,No,इकबाल डिपो खर्च,इकबाल डिपो खर्च,600.0,Manager
+56,2026-10-01,Other,Maintenance,SANJAY YADAV,No,टैंकर खुराकी,टैंकर खुराकी,700.0,Manager
+57,2026-10-01,Other,Maintenance,KAVITA,No,कविता सैलरी अगस्त माह,कविता सैलरी अगस्त माह,8907.0,Manager
+58,2026-10-01,Other,Maintenance,KAVITA,No,अगस्त माह राशन,अगस्त माह राशन,9580.0,Manager
+59,2026-10-01,Other,Maintenance,KAVITA,No,पेपर रोल,पेपर रोल,1800.0,Manager
+60,2026-10-02,Other,Maintenance,CHOTU KUMAR,No,"water coolar toti 2 ,hand flasar,teplan","water coolar toti 2 ,hand flasar,teplan",520.0,Manager
+62,2026-10-08,Other,Maintenance,UPENDRA YADAV,No,इकबाल डिपो खर्च,इकबाल डिपो खर्च,600.0,Manager
+61,2026-10-08,Other,Maintenance,UPENDRA YADAV,No,टैंकर खुराकी,टैंकर खुराकी,700.0,Manager
+63,2026-10-09,Other,Salary,RAMPRAVESH,No,July Salary Ikbal,July Salary Ikbal,15000.0,Admin User
+64,2026-10-10,Other,Maintenance,CHOTU KUMAR,No,DG Generator,DG Generator,3000.0,Manager
+65,2026-10-13,Other,Maintenance,HEERALAL,No,NHAI स्टांप नोटरी बनवाई,NHAI स्टांप नोटरी बनवाई,1150.0,Manager
+66,2026-10-14,Other,Maintenance,SHAILESH YADAV,No,कमोड मेंटेनेंस,कमोड मेंटेनेंस,600.0,Manager
+67,2026-10-16,Other,Salary,CHOTU KUMAR,No,June Salary paid Amit,June Salary paid Amit,15000.0,Admin User
+68,2026-10-18,Other,Maintenance,RAMPRAVESH,No,tractor kharcha,tractor kharcha,600.0,Admin User
+69,2026-10-18,Other,Maintenance,RAMPRAVESH,No,10 piece staff cap,10 piece staff cap,800.0,Admin User
+70,2026-10-18,Other,Generator,UPENDRA YADAV,No,DG Generator,DG Generator,3000.0,Admin User
+71,2026-10-19,Other,Salary,SANJAY YADAV,No,Sanjay paid the September salary.,Sanjay paid the September salary.,9208.0,Admin User
+72,2026-10-19,Other,Salary,UPENDRA YADAV,No,Upendra paid the September salary.,Upendra paid the September salary.,9539.0,Admin User
+73,2026-10-19,Other,Salary,KAVITA,No,The cook's September salary has been paid,The cook's September salary has been paid,4000.0,Admin User
+75,2026-10-20,Other,Salary,KAVITA,No,विनोद कुमार सितंबर माह सैलरी,विनोद कुमार सितंबर माह सैलरी,9600.0,Manager
+74,2026-10-20,Other,Salary,SHAILESH YADAV,No,बबलू सितंबर माह सैलरी,बबलू सितंबर माह सैलरी,9900.0,Manager
+76,2026-10-21,Other,Staff Welfare,UPENDRA YADAV,No,"Miठाई, चाय, पानी और गुलदस्ता का खर्च","Miठाई, चाय, पानी और गुलदस्ता का खर्च",1530.0,Admin User
+77,2026-10-22,Other,Maintenance,CHOTU KUMAR,No,wifi recharge paid,wifi recharge paid,1200.0,Admin User
+78,2026-10-22,Other,Maintenance,CHOTU KUMAR,No,tractor kharcha,tractor kharcha,700.0,Admin User
+79,2026-10-22,Other,Maintenance,CHOTU KUMAR,No,इकबाल डिपो खर्च,इकबाल डिपो खर्च,600.0,Admin User
+80,2026-10-22,Other,Salary,CHOTU KUMAR,No,Setember salary paid chotu,Setember salary paid chotu,8720.0,Admin User
+81,2026-10-22,Other,Salary,HEERALAL,No,Safai Karmi Salary Paid,Safai Karmi Salary Paid,7000.0,Admin User
+82,2026-10-23,Other,Salary,CHOTU KUMAR,No,जितेंद्र सैलरी सितंबर माह,जितेंद्र सैलरी सितंबर माह,9900.0,Manager
+83,2026-10-23,Other,Salary,SANJAY YADAV,No,बेचू सैलरी सितंबर माह,बेचू सैलरी सितंबर माह,9000.0,Manager
+84,2026-10-24,Other,Maintenance,CHOTU KUMAR,No,DG Generator,DG Generator,3000.0,Manager
+85,2026-10-26,Other,Maintenance,CHOTU KUMAR,No,लखनऊ सब्ज़ी,लखनऊ सब्ज़ी,990.0,Manager
+86,2026-10-26,Other,Maintenance,SHAILESH YADAV,No,पाइप ज्वाइंट,पाइप ज्वाइंट,50.0,Manager
+91,2026-10-27,Other,Maintenance,RAMPRAVESH,No,Machine Belt,Machine Belt,240.0,Admin User
+90,2026-10-27,Other,Maintenance,RAMPRAVESH,No,Setember ka rasan finayal gus correct,Setember ka rasan finayal gus correct,9500.0,Admin User
+88,2026-10-27,Other,Maintenance,SHAILESH YADAV,No,टैंकर खुराकी,टैंकर खुराकी,700.0,Admin User
+87,2026-10-27,Other,Maintenance,SHAILESH YADAV,No,इकबाल डिपो खर्च,इकबाल डिपो खर्च,600.0,Admin User
+89,2026-10-27,Other,Salary,RAMPRAVESH,No,इकबाल की अगस्त महीने की सैलरी,इकबाल की अगस्त महीने की सैलरी,15000.0,Admin User
+92,2026-10-28,Other,Maintenance,UPENDRA YADAV,No,Peaper roll,Peaper roll,1800.0,Manager
+93,2026-10-29,Other,Generator,SANJAY YADAV,No,D.G Use,D.G Use,3000.0,Admin User
+94,2026-10-30,Other,Salary,SHAILESH YADAV,No,शैलेश सैलरी सितम्बर माह,शैलेश सैलरी सितम्बर माह,9000.0,Manager
+95,2026-10-30,Other,Maintenance,CHOTU KUMAR,No,DG Generator,DG Generator,3000.0,Manager
+96,2026-10-31,Other,Salary,KAVITA,No,kavita salary september month,kavita salary september month,8400.0,Manager
+97,2026-11-01,Other,Maintenance,UPENDRA YADAV,No,टैंकर खुराकी,टैंकर खुराकी,700.0,Manager
+98,2026-11-01,Other,Maintenance,UPENDRA YADAV,No,इकबाल डिपो खर्च,इकबाल डिपो खर्च,600.0,Manager
+99,2026-11-03,Other,Maintenance,SHAILESH YADAV,No,बाट माप अधिकारी डीजल अमित,बाट माप अधिकारी डीजल अमित,1000.0,Manager
+100,2026-11-04,Other,Maintenance,CHOTU KUMAR,No,DG Generator,DG Generator,3000.0,Manager
+101,2026-11-05,Other,Maintenance,SANJAY YADAV,No,Tainkar khuraki,Tainkar khuraki,700.0,Admin User
+102,2026-11-05,Other,Maintenance,SANJAY YADAV,No,Dipo kharch Ekbal,Dipo kharch Ekbal,600.0,Admin User
+104,2026-11-06,Other,Maintenance,KAVITA,No,Anurag IOCL,Anurag IOCL,700.0,Admin User
+103,2026-11-06,Other,Maintenance,SHAILESH YADAV,No,Anurag iocl tea,Anurag iocl tea,150.0,Admin User
+105,2026-11-07,Other,Maintenance,RAMPRAVESH,No,Light Jhalar diwali expence,Light Jhalar diwali expence,1230.0,Admin User
+106,2026-11-09,Other,Maintenance,CHOTU KUMAR,No,Diwali Mithai Mala,Diwali Mithai Mala,3730.0,Manager
+107,2026-11-10,Other,Maintenance,KAVITA,No,Tainkar khuraki,Tainkar khuraki,700.0,Manager
+108,2026-11-10,Other,Maintenance,KAVITA,No,Dipo kharch Ekbal,Dipo kharch Ekbal,600.0,Manager
+109,2026-11-10,Other,Maintenance,UPENDRA YADAV,No,सफाई कर्मी (स्वीपर ),सफाई कर्मी (स्वीपर ),1500.0,Manager
+110,2026-11-11,Other,Salary,KAVITA,No,Randhir Advance,Randhir Advance,100.0,Manager
+111,2026-11-13,Other,Maintenance,SHAILESH YADAV,No,पनीर व चाय नाश्ता,पनीर व चाय नाश्ता,460.0,Manager
+112,2026-11-14,Other,Maintenance,SHAILESH YADAV,No,NHAI फल व सब्जी,भाई फल व सब्जी,930.0,Manager
+113,2026-11-14,Other,Maintenance,CHOTU KUMAR,No,trackter khuraki,trackter khuraki,700.0,Admin User
+114,2026-11-14,Petrol,Maintenance,CHOTU KUMAR,No,इकबाल डिपो खर्च,इकबाल डिपो खर्च,600.0,Admin User
+115,2026-11-14,Other,Maintenance,CHOTU KUMAR,No,safai karmi kharcha,safai karmi kharcha,1500.0,Admin User
+116,2026-11-16,Other,Generator,CHOTU KUMAR,No,D.G,D.G,3000.0,Admin User
+117,2026-11-16,Other,Maintenance,UPENDRA YADAV,No,mistri,mistri,1700.0,Admin User
+118,2026-11-16,Other,Maintenance,UPENDRA YADAV,No,printer 2 pics roller,printer 2 pics roller,2980.0,Admin User

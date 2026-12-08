@@ -1,0 +1,2 @@
+cogs_ratio,avg_monthly_expense,months,expenses_scaled,cogs_source
+0.85,97816.75,2,False,gross-margin heuristic (not purchase records)
