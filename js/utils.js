@@ -86,7 +86,7 @@ export const TEXT_COLUMN_RE = /(^|_|\s)(date|day|category|name|type|particulars|
 
 const CURRENCY_HEADER_RE = /(₹|amount|revenue|profit|cost|price|sales|expense|purchase|balance|collection|wage|salary)/i;
 
-const CURRENCY_METRIC_RE = /(revenue|profit(?!\s*margin)|cost(?!\s*of\s*sales\s*volume)|expense(?!.*\bper\b)|purchase\s*cost|sales\s*amount|amount|price|wage|salary|balance|collection|difference)/i;
+const CURRENCY_METRIC_RE = /(revenue|profit(?!\s*margin)|cost(?!\s*of\s*sales\s*volume)|expense(?!.*\bper\b)|purchase\s*cost|sales\s*amount|amount|price|wage|salary|balance|collection|difference|sales)/i;
 
 const NON_CURRENCY_METRIC_RE = /(quantity|volume|litre|liter|litres|liters|\bkg\b|kilogram|count|number|days|hours|\brate\b|per\s*unit|per\s*litre|per\s*kg|%|percent|margin)/i;
 
