@@ -152,7 +152,10 @@ export function render(container, datasets, createChart) {
                 </tr>
             </thead>
             <tbody>
-                ${sorted.map(r => `
+                ${sorted.map(r => {
+                    const diff = toNum(r['Difference (₹)']);
+                    const badgeClass = diff >= 0 ? 'badge-positive' : 'badge-negative';
+                    return `
                     <tr>
                         <td>${escapeHtml(r.Date)}</td>
                         <td>${escapeHtml(r.Day)}</td>
@@ -163,9 +166,9 @@ export function render(container, datasets, createChart) {
                         <td class="text-right">${formatCurrency(r['CNG Sale (₹)'])}</td>
                         <td class="text-right"><strong>${formatCurrency(r['Total Sale Amount (₹)'])}</strong></td>
                         <td class="text-right">${formatCurrency(r['Total Collection (₹)'])}</td>
-                        <td class="text-right">${formatCurrency(r['Difference (₹)'], 2)}</td>
+                        <td class="text-right"><span class="badge ${badgeClass}">${formatCurrency(r['Difference (₹)'], 2)}</span></td>
                     </tr>
-                `).join('')}
+                `;}).join('')}
             </tbody>
         `;
 
