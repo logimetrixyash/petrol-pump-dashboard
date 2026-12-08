@@ -192,18 +192,40 @@ export function render(container, datasets, createChart) {
             }
         });
 
-        // 2. Fuel Mix Chart
+        // 2. Fuel Mix Chart — responds to Fuel Focus filter
         const petrolRev = sumBy(filteredSales, 'Petrol Sale (₹)');
         const dieselRev = sumBy(filteredSales, 'Diesel Sale (₹)');
         const cngRev = sumBy(filteredSales, 'CNG Sale (₹)');
 
+        let fuelLabels;
+        let fuelData;
+        let fuelColors;
+
+        if (fuel === 'ALL') {
+            fuelLabels = ['Petrol', 'Diesel', 'CNG'];
+            fuelData = [petrolRev, dieselRev, cngRev];
+            fuelColors = ['#111827', '#4b5563', '#9ca3af'];
+        } else if (fuel === 'Petrol') {
+            fuelLabels = ['Petrol'];
+            fuelData = [petrolRev];
+            fuelColors = ['#111827'];
+        } else if (fuel === 'Diesel') {
+            fuelLabels = ['Diesel'];
+            fuelData = [dieselRev];
+            fuelColors = ['#4b5563'];
+        } else {
+            fuelLabels = ['CNG'];
+            fuelData = [cngRev];
+            fuelColors = ['#9ca3af'];
+        }
+
         createChart('dashFuelMixChart', {
             type: 'doughnut',
             data: {
-                labels: ['Petrol', 'Diesel', 'CNG'],
+                labels: fuelLabels,
                 datasets: [{
-                    data: [petrolRev, dieselRev, cngRev],
-                    backgroundColor: ['#111827', '#4b5563', '#9ca3af'],
+                    data: fuelData,
+                    backgroundColor: fuelColors,
                     borderColor: '#ffffff',
                     borderWidth: 2
                 }]
@@ -211,9 +233,19 @@ export function render(container, datasets, createChart) {
             options: {
                 responsive: true,
                 maintainAspectRatio: false,
-                plugins: { legend: { position: 'bottom' } }
+                plugins: {
+                    legend: { position: 'bottom' },
+                    tooltip: {
+                        callbacks: {
+                            label: context =>
+                                context.label + ': ₹' +
+                                context.parsed.toLocaleString('en-IN')
+                        }
+                    }
+                }
             }
         });
+
 
         // 3. Payment Mode Chart
         const cash = sumBy(filteredSales, 'Cash (₹)');
