@@ -52,7 +52,7 @@ export function render(container, datasets, createChart) {
             ${createKpiCard({ icon: '💵', label: 'Gross Revenue', value: formatCurrency(totalRevenue, 2), sub: `${sales.length} operating days` })}
             ${createKpiCard({ icon: '📦', label: 'Cost of Goods (Purchases)', value: formatCurrency(totalPurchases, 2), sub: `${purchases.length} invoices` })}
             ${createKpiCard({ icon: '💸', label: 'Operating Expenses', value: formatCurrency(totalExpenses, 2), sub: `${expenses.length} entries` })}
-            ${createKpiCard({ icon: '📈', label: 'Estimated Net Profit', value: formatCurrency(netProfit, 2), sub: `Net margin: ${netMargin.toFixed(2)}%` })}
+            ${createKpiCard({ icon: '📈', label: 'Estimated Net Profit', value: formatCurrency(netProfit, 2) })}
         </div>
 
         <div class="charts-grid-2">
