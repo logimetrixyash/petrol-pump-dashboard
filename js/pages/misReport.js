@@ -33,9 +33,17 @@ export function render(container, datasets, createChart) {
     const totalRevenue   = sumBy(sales, 'Total Sale Amount (₹)');
     const totalPurchases = sumBy(purchases, 'Total Amount (₹)');
     const totalExpenses  = sumBy(expenses, 'Amount (₹)');
-    const grossProfit    = totalRevenue - totalPurchases;
-    const netProfit      = grossProfit - totalExpenses;
+    const plTotal        = (profitLoss || []).find(r => String(r.Month || r.Category || '').toUpperCase() === 'TOTAL');
+    const netProfitMetric = (metrics || []).find(r => String(r.Metric || '').trim() === 'Net Operating Profit');
+    const grossProfit    = plTotal && plTotal['Gross Profit (₹)'] != null
+        ? toNum(plTotal['Gross Profit (₹)'])
+        : (totalRevenue - totalPurchases);
+    const netProfit      = netProfitMetric && netProfitMetric.Value != null
+        ? toNum(netProfitMetric.Value)
+        : (plTotal && plTotal['Net Profit (₹)'] != null ? toNum(plTotal['Net Profit (₹)']) : (grossProfit - totalExpenses));
     const netMargin      = totalRevenue > 0 ? (netProfit / totalRevenue) * 100 : 0;
+
+    console.log(grossProfit);
 
     container.innerHTML = `
         <div class="panel" style="margin-bottom: 1rem;">
@@ -52,7 +60,7 @@ export function render(container, datasets, createChart) {
             ${createKpiCard({ icon: '💵', label: 'Gross Revenue', value: formatCurrency(totalRevenue, 2), sub: `${sales.length} operating days` })}
             ${createKpiCard({ icon: '📦', label: 'Cost of Goods (Purchases)', value: formatCurrency(totalPurchases, 2), sub: `${purchases.length} invoices` })}
             ${createKpiCard({ icon: '💸', label: 'Operating Expenses', value: formatCurrency(totalExpenses, 2), sub: `${expenses.length} entries` })}
-            ${createKpiCard({ icon: '📈', label: 'Estimated Net Profit', value: formatCurrency(netProfit, 2) })}
+            ${createKpiCard({ icon: '📈', label: 'Estimated Net Profit', value: formatCurrency(netProfit, 2), sub: `Net margin: ${netMargin.toFixed(2)}%` })}
         </div>
 
         <div class="charts-grid-2">
